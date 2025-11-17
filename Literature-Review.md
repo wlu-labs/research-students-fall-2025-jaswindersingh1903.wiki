@@ -1,3 +1,14 @@
+## Nov 17, 2025
+
+https://www.sciencedirect.com/science/article/pii/S0360835225005650?via%3Dihub
+
+Summary: 
+
+
+
+
+
+
 EV charging demand, infrastructure needs, or forecasting:
 
 “Assessment of U.S. electric vehicle charging needs and announced deployments through 2032” — ICCT
